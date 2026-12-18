@@ -8,7 +8,7 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: MARKETPILOT_ACCESS_USERNAME
-        value: Akshay
+        value: marketpilot
       - key: MARKETPILOT_ACCESS_PASSWORD
         sync: Akshay
       - key: MARKETPILOT_ADMIN_TOKEN
