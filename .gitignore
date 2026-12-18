@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+marketpilot.db
+marketpilot-backup.sqlite3
+*.restore.tmp
+.venv/
