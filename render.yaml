@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: marketpilot-private
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: MARKETPILOT_ADMIN_TOKEN
+        sync: false
+      - key: MARKETPILOT_MONITOR_TOKEN
+        sync: false
+      - key: MARKETPILOT_DB_PATH
+        value: ./marketpilot.db
